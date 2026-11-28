@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Tonton Direct",
+  "short_name": "Tonton Direct",
+  "description": "Suivi de match en direct, hors ligne",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0F131A",
+  "theme_color": "#0F131A",
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icones/icone-masque-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
